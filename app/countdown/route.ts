@@ -21,7 +21,7 @@ export function GET(request: Request) {
   </style>
 </head>
 <body>
-  <iframe title="The Countdown at Cheekoos Backyards" src="https://konfedmedia.com/"
+  <iframe title="The Countdown at Cheekoos Backyards" src="https://konfedmedia.com/?v=0d407d2"
     sandbox="allow-scripts allow-same-origin allow-top-navigation-by-user-activation"></iframe>
 </body>
 </html>`, {
