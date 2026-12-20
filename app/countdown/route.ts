@@ -11,6 +11,9 @@ export function GET(request: Request) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Countdown · Konfed Media × Cheekoo’s Cafe · 31 Dec</title>
+  <link rel="icon" href="https://konfedmedia.com/favicon.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="https://konfedmedia.com/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="https://konfedmedia.com/apple-touch-icon.png" sizes="180x180">
   <link rel="canonical" href="https://konfedmedia.com/">
   <style>
     body { margin: 0; background: #171922 }
